@@ -100,7 +100,6 @@ namespace Assignment_2___AdvC_
                 new Product { Id = 9, Name = "Headphones", Category = "Electronics", Price = 150 }
             };
 
-
             #region Task 01
 
             //var electronics = ProductSearch(catalog, p => p.Category == "Electronics");
