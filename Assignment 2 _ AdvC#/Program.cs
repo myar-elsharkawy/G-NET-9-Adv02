@@ -101,7 +101,6 @@ namespace Assignment_2___AdvC_
             };
 
 
-
             #region Task 01
 
             //var electronics = ProductSearch(catalog, p => p.Category == "Electronics");
